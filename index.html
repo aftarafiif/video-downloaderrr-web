@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>HD Video Downloader</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎬 HD Video Downloader</h1>
+    <p>YouTube • TikTok • Instagram</p>
+
+    <form method="POST">
+        <input type="text" name="url" placeholder="Tempel URL video di sini..." required>
+
+        <select name="resolution">
+            <option value="2160">4K (2160p)</option>
+            <option value="1440">2K (1440p)</option>
+            <option value="1080">Full HD (1080p)</option>
+            <option value="720">HD (720p)</option>
+            <option value="480">SD (480p)</option>
+        </select>
+
+        <button type="submit">⬇ Download Sekarang</button>
+    </form>
+
+    <small>
+        Video akan otomatis masuk ke folder <b>Download / Galeri HP</b>
+    </small>
+</div>
+
+</body>
+</html>
